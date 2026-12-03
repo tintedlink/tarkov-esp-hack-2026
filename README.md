@@ -49,7 +49,7 @@ A: Yes — shows all extract points and their status.
 
 **Monthly downloads:** 1.2m+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://p-csx-5.com/tarkovesphack)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
